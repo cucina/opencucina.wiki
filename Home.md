@@ -1,0 +1,4 @@
+Opencucina has a number of components and libraries supporting a simple workflow engine which could be used as a service (WaaS). It distinctive chracteristics are:
+* the abstraction of the client model. The workflow engine does not have to know client's types. It only is concerned with process.
+* ability to call remote operations as part of the process. That includes operations on data model, which client knows best. And executing conditions invoving data model, ditto
+* pseudo-distributed transactional support. Consider scenario - Client starts a transaction and makes a call to WaaS to perform a process action among other things. As part of that process WaaS calls to a clientside operation(s) or condition(s). These clientside executions will be done in the context of the existing transaction. 
