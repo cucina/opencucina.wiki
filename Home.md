@@ -2,3 +2,5 @@ Opencucina has a number of components and libraries supporting a simple workflow
 * the abstraction of the client model. The workflow engine does not have to know client's types. It only is concerned with process.
 * ability to call remote operations as part of the process. That includes operations on data model, which client knows best. And executing conditions invoving data model, ditto
 * pseudo-distributed transactional support. Consider scenario - Client starts a transaction and makes a call to WaaS to perform a process action among other things. As part of that process WaaS calls to a clientside operation(s) or condition(s). These clientside executions will be done in the context of the existing transaction. 
+
+Note that the engine is quite simple, not BPML compliant, there is no UI to admin and manage it. The ultimate goal is to implement the wrapper providing some of the features above and wrap and existing workflow engine (with UI, BPML etc) to be deployable as WaaS.
